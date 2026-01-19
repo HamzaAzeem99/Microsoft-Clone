@@ -1,4 +1,4 @@
-let name = prompt("Enter Your Name (First Letter Capital)")
+let name = prompt("Enter Your First Name (First Letter Capital)")
 let logo = (document.getElementById("userLogo"))
 
 
