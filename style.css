@@ -6,6 +6,7 @@
 
 html,
 body {
+    cursor: url(./icons/Grey.png) , auto;
     max-width: 100vw;
     /* max-height: 100vh; */
     /* overflow: hidden; */
@@ -16,6 +17,8 @@ body {
     height: 28px;
     background-color: aqua;
 } */
+
+
 .logo {
     margin-top: -8px;
 
